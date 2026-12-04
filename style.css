@@ -20,10 +20,10 @@
   --light-surface: #F4F7FB;
   --text-dark: #FFFFFF;
   --text-light: #0F172A;
-  --text-muted: rgba(226, 238, 255, 0.62);
-  --text-muted-light: rgba(15, 23, 42, 0.62);
+  --text-muted: rgba(226, 238, 255, 0.68);
+  --text-muted-light: #475569;
   --border-dark: rgba(56, 163, 255, 0.22);
-  --border-light: rgba(15, 23, 42, 0.1);
+  --border-light: rgba(15, 23, 42, 0.14);
   --radius: 28px;
   --radius-md: 18px;
   --radius-sm: 14px;
@@ -190,6 +190,9 @@ body {
   background: rgba(255, 255, 255, 0.05);
   color: #fff;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .share-icon {
@@ -878,11 +881,11 @@ body {
   margin-top: 10px;
   text-align: center;
   font-size: 10px;
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.55);
 }
 
 /* ============================================
-   MODO CLARO
+   MODO CLARO – ALTO CONTRASTE
 ============================================ */
 body.light {
   background: var(--light-bg);
@@ -898,15 +901,17 @@ body.light .card {
 body.light .profile h1,
 body.light .section-heading h2,
 body.light .brand-logo,
-body.light .stat-number {
-  color: var(--text-light);
+body.light .stat-number,
+body.light .share-modal-content h3,
+body.light .site-pill strong {
+  color: #0F172A;
 }
 
 body.light .role,
 body.light .location i,
 body.light .stat-icon,
 body.light .site-pill i:first-child {
-  color: #0284C7;
+  color: #0369A1;
 }
 
 body.light .subtitle,
@@ -915,12 +920,20 @@ body.light .hero-side small,
 body.light .section-sub,
 body.light .stat-label,
 body.light .brand-lockup > small,
-body.light .tagline {
-  color: var(--text-muted-light);
+body.light .tagline,
+body.light .location,
+body.light .site-pill small,
+body.light .share-subtitle,
+body.light .qr-box p {
+  color: #475569;
+}
+
+body.light .copyright {
+  color: #64748B;
 }
 
 body.light .hero-side .signature {
-  color: var(--text-light);
+  color: #0F172A;
 }
 
 body.light .value-banner,
@@ -928,30 +941,43 @@ body.light .stats,
 body.light .site-pill {
   background: var(--light-surface);
   border-color: var(--border-light);
-  color: var(--text-light);
+  color: #0F172A;
 }
 
 body.light .social-link {
-  color: var(--text-light);
+  color: #0F172A;
   border-color: var(--border-light);
   background: var(--light-surface);
 }
 
 body.light .theme-toggle,
 body.light .share-btn {
-  color: var(--text-light);
+  color: #0F172A;
   background: var(--light-surface);
   border-color: var(--border-light);
 }
 
 body.light .share-modal-content {
   background: var(--light-card);
-  color: var(--text-light);
+  color: #0F172A;
+  border-color: var(--border-light);
+}
+
+body.light .close-share {
+  color: #0F172A;
+  background: var(--light-surface);
+  border-color: var(--border-light);
 }
 
 body.light .share-action {
-  color: var(--text-light);
+  color: #0F172A;
   background: var(--light-surface);
+  border-color: var(--border-light);
+}
+
+body.light .qr-box {
+  background: var(--light-surface);
+  border-color: var(--border-light);
 }
 
 @media (max-width: 440px) {
