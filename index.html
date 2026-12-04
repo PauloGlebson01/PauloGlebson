@@ -4,17 +4,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SoftPower | Cartão Digital Premium</title>
+  <title>Paulo Glebson | SoftPower Soluções Digitais</title>
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="icon" type="image/png" href="assets/LOGO-SOFT.png">
 </head>
 
 <body>
@@ -35,14 +35,14 @@
           <i class="fas fa-moon"></i>
         </button>
         <button class="share-btn" id="shareBtn" aria-label="Compartilhar cartão">
-          <i class="fas fa-share-alt"></i> Compartilhar
+          <i class="fas fa-share-alt"></i> <span>Compartilhar</span>
         </button>
       </div>
 
       <!-- MODAL DE COMPARTILHAMENTO -->
       <div class="share-modal" id="shareModal">
         <div class="share-modal-content">
-          <button class="close-share" id="closeShare"><i class="fas fa-times"></i></button>
+          <button class="close-share" id="closeShare" aria-label="Fechar modal"><i class="fas fa-times"></i></button>
 
           <div class="share-header">
             <i class="fas fa-share-alt share-icon"></i>
@@ -71,181 +71,191 @@
         </div>
       </div>
 
-      <!-- PERFIL -->
-      <div class="profile">
+      <!-- CABEÇALHO EDITORIAL + PERFIL -->
+      <div class="hero-header">
+        <div class="hero-side left">
+          <span>TECNOLOGIA<br>QUE TRANSFORMA<br>NEGÓCIOS</span>
+          <i class="accent-line"></i>
+        </div>
+
         <div class="avatar-wrapper">
           <div class="avatar-ring"></div>
           <div class="avatar">
-            <img src="assets/Paulo glebson.png" alt="SoftPower">
+            <img src="assets/Paulo glebson.png" alt="Paulo Glebson">
           </div>
-          <div class="status-dot"></div>
+          <div class="verified-badge" title="Perfil Verificado">
+            <i class="fas fa-check"></i>
+          </div>
         </div>
 
+        <div class="hero-side right">
+          <span class="signature">Paulo Glebson</span>
+          <small>INOVAÇÃO<br>RESULTADOS<br>PESSOAS</small>
+          <i class="accent-line"></i>
+        </div>
+      </div>
+
+      <div class="profile">
         <h1>Paulo Glebson</h1>
+        <p class="role">CEO &amp; FOUNDER</p>
         <p class="subtitle">SoftPower Soluções Digitais</p>
-        <div class="badge">
-          <i class="fas fa-rocket"></i>
-          <span>Tecnologia que Transforma</span>
-          <i class="fas fa-rocket"></i>
-        </div>
-      </div>
+        <p class="location"><i class="fas fa-map-marker-alt"></i> João Pessoa - PB</p>
 
-      <!-- PRODUTOS -->
-      <div class="products">
-
-        <!-- SOFTCLICK -->
-        <div class="product-card softclick">
-          <div class="product-header">
-            <span class="product-icon"><i class="fas fa-cut"></i></span>
-            <div class="product-info">
-              <span class="product-name">SoftClick</span>
-              <span class="product-tag">Barbearias &amp; Beauty</span>
-            </div>
-          </div>
-          <div class="product-actions">
-            <a href="https://softpowersolucoesdigitais.vercel.app/softclick.html" class="btn-product" target="_blank">
-              <i class="fas fa-arrow-right"></i> Conhecer
-            </a>
-            <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20SoftClick." class="btn-whatsapp" target="_blank">
-              <i class="fab fa-whatsapp"></i>
-            </a>
-          </div>
+        <div class="value-banner">
+          <i class="fas fa-chart-column"></i>
+          <span>Tecnologia que transforma negócios e gera crescimento sustentável.</span>
         </div>
 
-        <div class="product-divider"></div>
-
-        <!-- DEDETIZE+ -->
-        <div class="product-card dedetize">
-          <div class="product-header">
-            <span class="product-icon"><i class="fas fa-bug"></i></span>
-            <div class="product-info">
-              <span class="product-name">Dedetize+</span>
-              <span class="product-tag">Controle de Pragas</span>
-            </div>
-          </div>
-          <div class="product-actions">
-            <a href="https://softpowersolucoesdigitais.vercel.app/dedetize.html" class="btn-product" target="_blank">
-              <i class="fas fa-arrow-right"></i> Conhecer
-            </a>
-            <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Dedetize+." class="btn-whatsapp" target="_blank">
-              <i class="fab fa-whatsapp"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="product-divider"></div>
-
-        <!-- ATENDEMESA -->
-        <div class="product-card atendemesa">
-          <div class="product-header">
-            <span class="product-icon"><i class="fas fa-bell-concierge"></i></span>
-            <div class="product-info">
-              <span class="product-name">AtendeMesa</span>
-              <span class="product-tag">Bares, Lanchonetes &amp; Restaurantes</span>
-            </div>
-          </div>
-          <div class="product-actions">
-            <a href="https://softpowersolucoesdigitais.vercel.app/atendemesa.html" class="btn-product" target="_blank">
-              <i class="fas fa-arrow-right"></i> Conhecer
-            </a>
-            <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20AtendeMesa." class="btn-whatsapp" target="_blank">
-              <i class="fab fa-whatsapp"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="product-divider"></div>
-
-        <!-- EDUCAÇÃO -->
-        <div class="product-card educacao">
-          <div class="product-header">
-            <span class="product-icon"><i class="fas fa-graduation-cap"></i></span>
-            <div class="product-info">
-              <span class="product-name">SoftPower Educação</span>
-              <span class="product-tag">Materiais Educativos</span>
-            </div>
-          </div>
-          <div class="product-actions">
-            <a href="https://softpowersolucoesdigitais.vercel.app/educacao.html" class="btn-product" target="_blank">
-              <i class="fas fa-arrow-right"></i> Conhecer
-            </a>
-            <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20Materiais%20Educativos." class="btn-whatsapp" target="_blank">
-              <i class="fab fa-whatsapp"></i>
-            </a>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- CONTATO RÁPIDO -->
-      <div class="quick-contact">
-        <a href="https://wa.me/5583981011900" class="btn-contact whatsapp" target="_blank">
-          <i class="fab fa-whatsapp"></i> (83) 98101-1900
-        </a>
-        <a href="mailto:softpowersolucoesdigitais@gmail.com" class="btn-contact email" target="_blank">
-          <i class="fas fa-envelope"></i> E-mail
-        </a>
-      </div>
-
-      <!-- BOTÃO SITE INSTITUCIONAL -->
-      <div class="site-institutional" style="position: relative; z-index: 2; margin-bottom: 16px;">
-        <a href="https://softpowersolucoesdigitais.vercel.app" target="_blank" class="btn-site" style="
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 10px;
-          padding: 12px;
-          border-radius: var(--radius-sm);
-          background: var(--softblue-gradient);
-          color: #fff;
-          text-decoration: none;
-          font-weight: 600;
-          font-size: 14px;
-          transition: var(--transition);
-          box-shadow: 0 4px 20px rgba(33, 153, 239, 0.2);
-        ">
-          <i class="fas fa-globe"></i>
-          Visite nosso Site Institucional
-          <i class="fas fa-arrow-right"></i>
+        <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20falar%20com%20a%20SoftPower."
+           class="cta-whatsapp" target="_blank">
+          <span class="cta-icon"><i class="fab fa-whatsapp"></i></span>
+          <span class="cta-text">
+            <strong>Fale comigo agora</strong>
+            <small>via WhatsApp</small>
+          </span>
+          <i class="fas fa-chevron-right cta-arrow"></i>
         </a>
       </div>
 
       <!-- STATS -->
       <div class="stats">
         <div class="stat-item">
-          <span class="stat-number">4</span>
-          <span class="stat-label">Produtos</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item">
+          <i class="fas fa-users stat-icon"></i>
           <span class="stat-number">50+</span>
-          <span class="stat-label">Clientes</span>
+          <span class="stat-label">Clientes atendidos</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat-item">
+          <i class="fas fa-star stat-icon"></i>
           <span class="stat-number">98%</span>
           <span class="stat-label">Satisfação</span>
         </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <i class="fas fa-trophy stat-icon"></i>
+          <span class="stat-number">1+</span>
+          <span class="stat-label">Anos de experiência</span>
+        </div>
       </div>
 
-      <!-- RODAPÉ -->
-      <div class="footer">
-        <div class="social-footer">
-          <a href="https://www.instagram.com/softpower.solucoes" target="_blank" aria-label="Softpower" class="social-link">
-            <i class="fab fa-instagram"></i>
+      <!-- SOLUÇÕES DIGITAIS -->
+      <div class="section-heading">
+        <h2>Nossas Soluções Digitais</h2>
+        <div class="section-sub">
+          <i class="accent-line"></i>
+          <span>NEGÓCIOS MAIS EFICIENTES<br>COM A TECNOLOGIA CERTA</span>
+        </div>
+      </div>
+
+      <div class="products">
+
+        <!-- SOFTCLICK -->
+        <div class="product-card softclick">
+          <a href="https://softpowersolucoesdigitais.vercel.app/softclick.html" class="product-main-link" target="_blank">
+            <span class="product-icon"><i class="fas fa-cut"></i></span>
+            <div class="product-info">
+              <span class="product-name">SoftClick</span>
+              <span class="product-tag">Beleza e Estética</span>
+              <span class="product-desc">Gestão completa de agendamentos, clientes e vendas.</span>
+            </div>
+            <span class="product-arrow"><i class="fas fa-arrow-right"></i></span>
           </a>
-          <a href="https://www.facebook.com/profile.php?id=61593099233240" target="_blank" aria-label="Facebook" class="social-link">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-          <a href="https://wa.me/5583986066093" target="_blank" aria-label="WhatsApp" class="social-link">
+          <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20SoftClick."
+             class="btn-whatsapp" target="_blank" aria-label="WhatsApp SoftClick">
             <i class="fab fa-whatsapp"></i>
           </a>
-          <a href="https://www.tiktok.com/@softpower.solucoes" target="_blank" aria-label="TikTok" class="social-link">
-            <i class="fab fa-tiktok"></i>
+        </div>
+
+        <!-- DEDETIZE+ -->
+        <div class="product-card dedetize">
+          <a href="https://softpowersolucoesdigitais.vercel.app/dedetize.html" class="product-main-link" target="_blank">
+            <span class="product-icon"><i class="fas fa-bug"></i></span>
+            <div class="product-info">
+              <span class="product-name">Dedetize+</span>
+              <span class="product-tag">Controle de Pragas</span>
+              <span class="product-desc">Sistema completo para gestão de serviços e clientes.</span>
+            </div>
+            <span class="product-arrow"><i class="fas fa-arrow-right"></i></span>
           </a>
-          <a href="https://softpowersolucoesdigitais.vercel.app" target="_blank" aria-label="Site Institucional" class="social-link">
+          <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Dedetize+."
+             class="btn-whatsapp" target="_blank" aria-label="WhatsApp Dedetize+">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+
+        <!-- ATENDEMESA -->
+        <div class="product-card atendemesa">
+          <a href="https://softpowersolucoesdigitais.vercel.app/atendemesa.html" class="product-main-link" target="_blank">
+            <span class="product-icon"><i class="fas fa-bell-concierge"></i></span>
+            <div class="product-info">
+              <span class="product-name">AtendeMesa</span>
+              <span class="product-tag">Bares, Lanchonetes e Restaurantes</span>
+              <span class="product-desc">Cardápio digital, pedidos e gestão do seu negócio.</span>
+            </div>
+            <span class="product-arrow"><i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20AtendeMesa."
+             class="btn-whatsapp" target="_blank" aria-label="WhatsApp AtendeMesa">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+
+        <!-- EDUCAÇÃO -->
+        <div class="product-card educacao">
+          <a href="https://softpowersolucoesdigitais.vercel.app/educacao.html" class="product-main-link" target="_blank">
+            <span class="product-icon"><i class="fas fa-graduation-cap"></i></span>
+            <div class="product-info">
+              <span class="product-name">SoftPower Educação</span>
+              <span class="product-tag">Materiais Educativos</span>
+              <span class="product-desc">Conteúdos que geram conhecimento e resultados.</span>
+            </div>
+            <span class="product-arrow"><i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="https://wa.me/5583981011900?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20os%20Materiais%20Educativos."
+             class="btn-whatsapp" target="_blank" aria-label="WhatsApp SoftPower Educação">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- RODAPÉ E SITE INSTITUCIONAL -->
+      <div class="footer">
+        <div class="footer-bar">
+          <div class="social-footer">
+            <a href="https://www.instagram.com/softpower.solucoes" target="_blank" aria-label="Instagram" class="social-link">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61593099233240" target="_blank" aria-label="Facebook" class="social-link">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.tiktok.com/@softpower.solucoes" target="_blank" aria-label="TikTok" class="social-link">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="mailto:softpowersolucoesdigitais@gmail.com" target="_blank" aria-label="E-mail" class="social-link">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <a href="https://softpowersolucoesdigitais.vercel.app" target="_blank" class="site-pill">
             <i class="fas fa-globe"></i>
+            <span>
+              <strong>Visite nosso site</strong>
+              <small>softpowersolucoesdigitais.vercel.app</small>
+            </span>
+            <i class="fas fa-chevron-right"></i>
           </a>
+        </div>
+
+        <div class="brand-lockup">
+          <div class="brand-logo">
+            <img src="assets/LOGO-SOFT.png" alt="Logo SoftPower" class="brand-logo-side">
+            <span>SoftPower</span>
+          </div>
+          <small>Soluções Digitais</small>
+          <p class="tagline">IDEIAS | TECNOLOGIA | RESULTADOS</p>
         </div>
 
         <p class="copyright">
@@ -256,8 +266,6 @@
     </div>
   </div>
 
-  <!-- JS -->
   <script src="script.js"></script>
-
 </body>
 </html>
